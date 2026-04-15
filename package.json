@@ -1,0 +1,8 @@
+{
+  "name": "thedash",
+  "version": "1.0.0",
+  "description": "Generic blockchain analytics dashboard for NFT collections",
+  "dependencies": {
+    "ethers": "^6.0.0"
+  }
+}
